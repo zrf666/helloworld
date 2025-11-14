@@ -16,7 +16,7 @@ import java.net.Socket;
  */
 
 public final class ExecutionDataClient {
-    private static final String DESTFILE = "jacoco-client.exec";
+    private static final String DESTFILE = "jacoco.exec";
 
     private static final String ADDRESS = "127.0.0.1";
 

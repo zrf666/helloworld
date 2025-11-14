@@ -50,7 +50,7 @@ public class ReportGenerator {
      */
     public ReportGenerator(final File projectDirectory) {
         this.title = projectDirectory.getName();
-        this.executionDataFile = new File(projectDirectory, "jacoco-client.exec");
+        this.executionDataFile = new File(projectDirectory, "jacoco.exec");
         this.classesDirectory = new File(projectDirectory, "target/classes");
         this.sourceDirectory = new File(projectDirectory, "src/main/java");
         this.reportDirectory = new File(projectDirectory, "coveragereport");
@@ -130,7 +130,7 @@ public class ReportGenerator {
      */
     public static void main(final String[] args) throws IOException {
         final ReportGenerator generator = new ReportGenerator(
-                new File("E:/MyWorkspace/SpringBoot/RuoYi/ruoyi-admin"));
+                new File("E:\\MyWorkspace\\SpringBoot\\helloworld"));
         generator.create();
 //        for (int i = 0; i < args.length; i++) {
 //            final ReportGenerator generator = new ReportGenerator(
