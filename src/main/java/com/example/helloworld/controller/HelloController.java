@@ -34,4 +34,9 @@ public class HelloController {
     public String greeting(@RequestParam(value = "name", defaultValue = "World") String name) {
         return String.format("Hello, %s!", name);
     }
+
+    @GetMapping("/jacoco")
+    public String jacoco(@RequestParam(value = "name", defaultValue = "World") String name) {
+        return String.format("Jacoco, %s!", name);
+    }
 }
